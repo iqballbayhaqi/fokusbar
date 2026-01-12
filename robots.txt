@@ -1,0 +1,16 @@
+# Robots.txt for FokusBar
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://fokusbar.com/sitemap.xml
+
+# Disallow access to unused assets
+Disallow: /_unused/
+
+# Allow crawling of images
+Allow: /images/
+
+# Allow CSS and JS
+Allow: /css/
